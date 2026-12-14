@@ -445,7 +445,7 @@ public static class Toml
     /// <summary>Collapses CRLF to LF so no rule below has to mention a carriage return.</summary>
     private static string Normalize(string text)
     {
-        if (text.StartsWith('﻿'))
+        if (text.StartsWith('﻿', StringComparison.Ordinal))
         {
             text = text[1..];
         }
