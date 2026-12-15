@@ -5,7 +5,7 @@
     <AssemblyName>Keypaste.Infrastructure</AssemblyName>
     <Description>keypaste's pieces that know nothing of a vault: TOML, CSV, framing, atomic files, versions and the command line's conventions.</Description>
     <!-- A RID-specific publish reaches this project through ProjectReference, as it reaches Keypaste.Core. -->
-    <RuntimeIdentifiers>linux-x64;linux-arm64;osx-arm64;win-x64</RuntimeIdentifiers>
+    <RuntimeIdentifiers>linux-x64;linux-arm64;osx-arm64;osx-x64;win-x64;win-arm64</RuntimeIdentifiers>
   </PropertyGroup>
 
   <ItemGroup>
